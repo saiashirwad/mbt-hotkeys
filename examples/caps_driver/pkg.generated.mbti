@@ -1,0 +1,15 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "saiashirwad/hotkeys-caps-driver"
+
+// Values
+
+// Errors
+
+// Types and methods
+pub struct CapsDriver(@saiashirwad/hotkeys/Hotkeys.Registry)
+pub fn CapsDriver::new(@saiashirwad/hotkeys/Hotkeys.Registry) -> Self
+pub impl @opraying/caps/Hotkeys.HotkeyDriver for CapsDriver
+
+// Type aliases
+
+// Traits

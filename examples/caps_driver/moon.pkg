@@ -1,0 +1,10 @@
+import {
+  "opraying/caps/Hotkeys" @caps_hotkeys,
+  "saiashirwad/hotkeys/Hotkeys" @hotkeys,
+}
+
+import {
+  "saiashirwad/hotkeys-caps-driver" @caps_driver,
+} for "test"
+
+supported_targets = "native+js"

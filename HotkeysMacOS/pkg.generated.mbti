@@ -1,0 +1,30 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "saiashirwad/hotkeys-macos"
+
+import {
+  "opraying/objc2/AppKit",
+  "saiashirwad/hotkeys/Hotkeys",
+}
+
+// Values
+pub fn hold_input(@AppKit.NSEvent) -> @Hotkeys.HoldInput
+
+pub fn record(@AppKit.NSEvent) -> @Hotkeys.Recorded
+
+pub fn registry() -> @Hotkeys.Registry
+
+pub fn set_menu_shortcut(@AppKit.NSMenuItem, @Hotkeys.Shortcut) -> Unit
+
+pub fn watch_modifier(key~ : () -> @Hotkeys.ModifierKey?, on_signal~ : (@Hotkeys.HoldSignal) -> Unit) -> ModifierWatch
+
+// Errors
+
+// Types and methods
+pub struct ModifierWatch {
+  // private fields
+}
+pub fn ModifierWatch::stop(Self) -> Unit
+
+// Type aliases
+
+// Traits

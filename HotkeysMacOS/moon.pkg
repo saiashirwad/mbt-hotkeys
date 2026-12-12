@@ -1,0 +1,13 @@
+import {
+  "saiashirwad/hotkeys/Hotkeys" @hotkeys,
+  "opraying/objc2/AppKit",
+  "opraying/objc2/Foundation",
+  "opraying/objc2/Objc2Runtime",
+}
+
+import {
+  "saiashirwad/hotkeys-macos" @hotkeys_macos,
+  "opraying/objc2/CoreGraphics",
+} for "test"
+
+supported_targets = "native"
